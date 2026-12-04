@@ -1,0 +1,11 @@
+{
+  "kind": "screen",
+  "state": "published",
+  "revision": 5,
+  "version": 1,
+  "validation": "succeeded",
+  "contract": "hr-ai-v1",
+  "currentModelRevision": 2,
+  "snapshotModelRevision": "2",
+  "savedPromptMatchesPublished": true
+}

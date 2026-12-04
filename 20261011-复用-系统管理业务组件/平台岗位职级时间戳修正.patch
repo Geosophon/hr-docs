@@ -1,0 +1,9 @@
+--- a/platform-sd-auth/src/main/kotlin/com/zz/platform/sd/auth/dataset/sso/TenantCatalogDataset.kt
++++ b/platform-sd-auth/src/main/kotlin/com/zz/platform/sd/auth/dataset/sso/TenantCatalogDataset.kt
+@@ -208,7 +208,7 @@
+                 remark = row.getString("remark"),
+                 status = row.getInt("status", 1),
+                 sortNo = row.getInt("sort_no"),
+-                updateTime = row.getString("update_time"),
++                updateTime = row["update_time"]?.toString().orEmpty(),
+             )
